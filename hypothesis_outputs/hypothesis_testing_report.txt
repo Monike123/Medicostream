@@ -1,0 +1,72 @@
+================================================================================
+               COMPREHENSIVE HYPOTHESIS TESTING REPORT
+================================================================================
+
+Generated: 2026-01-13 15:01:50
+Dataset: d:/Medicostream/Image_csv_sync_Output/final_synced_data.csv
+
+================================================================================
+EXECUTIVE SUMMARY
+================================================================================
+
+Hypothesis 1:
+   Conclusion: INCONCLUSIVE
+   P-value: 0.6687659275776268
+
+Hypothesis 2:
+   Conclusion: SUPPORTED
+   P-value: 0.0
+
+Hypothesis 3:
+   Conclusion: SUPPORTED
+   P-value: 1.4088594198037596e-18
+
+Hypothesis 4:
+   Conclusion: INCONCLUSIVE
+   P-value: 1.0
+
+
+================================================================================
+DETAILED RESULTS
+================================================================================
+
+
+HYPOTHESIS 1
+--------------------------------------------------------------------------------
+  conclusion: INCONCLUSIVE
+  p_value: 0.668766
+  chi2: 0.183049
+  cramers_v: 0.003033
+  male_prevalence: 41.541796
+  female_prevalence: 41.232227
+
+
+HYPOTHESIS 2
+--------------------------------------------------------------------------------
+  conclusion: SUPPORTED
+  p_value: 0.000000
+  cooccurrence_rate: 36.049053
+  threshold: 30.000000
+  patients_with_multiple: 2969
+
+
+HYPOTHESIS 3
+--------------------------------------------------------------------------------
+  conclusion: SUPPORTED
+  p_value: 0.000000
+  cohens_d: 0.117278
+  older_mean: 0.672966
+  younger_mean: 0.569502
+
+
+HYPOTHESIS 4
+--------------------------------------------------------------------------------
+  conclusion: INCONCLUSIVE
+  p_value: 1.000000
+  cohens_d: -0.264112
+  pa_mean: 0.527835
+  ap_mean: 0.762888
+
+================================================================================
+END OF REPORT
+================================================================================
